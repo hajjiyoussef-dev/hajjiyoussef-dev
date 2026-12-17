@@ -11,9 +11,10 @@
 
 <br/>
 
-<!-- <a href="https://yhajji.me">
+<a href="https://yhajji.me">
   <img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" />
-</a> -->
+</a> 
+
 <a href="https://www.linkedin.com/in/youssef-hajji-70383b267/">
   <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=38BDF8" />
 </a>
@@ -64,7 +65,7 @@ on creating reliable, maintainable and meaningful software.
 
 <div align="center">
 
-[![yhajji's 42 stats](https://badge.mediaplus.ma/binary/yhajji)](https://github.com/oakoudad/badge42)
+<!-- [![yhajji's 42 stats](https://badge.mediaplus.ma/binary/yhajji)](https://github.com/oakoudad/badge42) -->
 
 **1337 Coding School · 42 Network · Since 2024**
 
