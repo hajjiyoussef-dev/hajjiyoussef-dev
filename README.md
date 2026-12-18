@@ -11,7 +11,7 @@
 
 <br/>
 
-<a href="https://yhajji.me">
+<a href="https://yhajji.vercel.app">
   <img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" />
 </a> 
 
@@ -311,7 +311,7 @@ A simplified Unix shell inspired by Bash.
 I'm open to internship opportunities, collaborations,
 technical discussions and interesting engineering projects.
 
-<a href="https://yhajji.me">
+<a href="https://yhajji.vercel.app">
   <img src="https://img.shields.io/badge/Visit%20My%20Portfolio-075985?style=for-the-badge&logo=googlechrome&logoColor=white" />
 </a>
 
